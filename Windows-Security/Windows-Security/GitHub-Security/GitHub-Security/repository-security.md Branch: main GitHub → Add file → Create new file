@@ -1,0 +1,61 @@
+
+# GitHub Repository Security
+
+## 1. Objective
+
+The objective of this activity is to understand and apply security practices for protecting GitHub repositories.
+
+## 2. Introduction
+
+Repository security helps protect source code from unauthorized access, accidental exposure of sensitive information, and security vulnerabilities.
+
+## 3. Important Security Features
+
+### Dependabot Alerts
+Dependabot identifies vulnerable dependencies and provides security alerts.
+
+### Dependabot Security Updates
+Helps update dependencies when security vulnerabilities are detected.
+
+### Secret Scanning
+Helps detect exposed secrets such as API keys and access tokens in repositories.
+
+### Repository Access Control
+Controls who can view or modify repository contents.
+
+## 4. Practical Implementation
+
+The following steps are included:
+
+1. Open the GitHub repository.
+2. Navigate to Settings.
+3. Open the Security section.
+4. Review available security features.
+5. Enable Dependabot alerts if available.
+6. Review Dependabot security updates.
+7. Check secret scanning availability.
+8. Review repository access permissions.
+
+## 5. Security Benefits
+
+- Helps identify vulnerable dependencies.
+- Reduces accidental exposure of secrets.
+- Improves source code protection.
+- Helps manage repository access.
+- Supports secure software development.
+
+## 6. Verification
+
+Repository security settings were reviewed.
+
+**Observed Result:**  
+Record which security features are available and enabled.
+
+## 7. Evidence
+
+- 12-GitHub-Dependabot.png
+- 13-GitHub-Repository-Security.png
+
+## 8. Conclusion
+
+GitHub provides useful security features that help developers identify vulnerabilities and protect their repositories.
